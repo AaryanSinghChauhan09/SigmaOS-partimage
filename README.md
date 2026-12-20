@@ -1,6 +1,6 @@
 # SigmaOS-partimage
 
-No GitHub description is set; component scope remains unclassified.
+partition/disk image backup and restore.
 
 - **Category:** Graphics
 - **Engine:** image_graphics
