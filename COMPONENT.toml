@@ -7,7 +7,7 @@ description = "Writes a self-describing image file: a fixed header (magic, sourc
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-partimage"]
 depends_on = []
 
 [maturity]
