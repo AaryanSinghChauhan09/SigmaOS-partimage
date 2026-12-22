@@ -4,7 +4,7 @@ Writes a self-describing image file: a fixed header (magic, source size, MD5 dig
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-partimage`
 - **Maturity:** Implemented
 - **Language:** rust
 
